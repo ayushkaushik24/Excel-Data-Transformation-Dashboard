@@ -3,9 +3,8 @@
 An end-to-end Excel data analytics project completed under the **AI Data Sprint (Bharat Cares × IBM SkillsBuild)**, transforming a raw 1,013-record employee and sales dataset into a clean, validated dataset and executive KPI dashboard.
 
 ## 🖼️ Dashboard Previews
-![Dashboard Preview 1](dashboard_preview.png1)
-![Dashboard Preview 2](dashboard_preview.png2)
-
+![Dashboard Preview 1](dashboard_preview.png1.png)
+![Dashboard Preview 2](dashboard_preview.png2.png)
 ## 🛠️ Project Workflow
 
 ### 1. Data Cleaning
